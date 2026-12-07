@@ -1,16 +1,25 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "businesssurvival",
+  "title": "Business Survival",
+  "description": "How many of 100 new Canadian businesses are still operating ten years later? Compare sectors, starting sizes and report editions.",
+  "category": "explorers",
+  "tags": [
+    "business",
+    "survival",
+    "Canada",
+    "entrepreneurs",
+    "startups",
+    "employment",
+    "ISED",
+    "statistics"
+  ],
+  "icon": "chart-no-axes-combined",
+  "url": "/businesssurvival/",
+  "source": "https://github.com/jsdyer/businesssurvival",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Innovation, Science and Economic Development Canada, Key Small Business Statistics, historical editions."
   }
 }
